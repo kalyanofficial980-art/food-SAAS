@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123b37">
+  <meta name="description" content="Your private, personal planner for everyday life.">
+  <title>Life Desk – Your personal planner</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="model.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a href="#home" class="brand"><span class="brand-mark">L.</span><span>Life Desk<small>Your personal space</small></span></a>
+      <nav id="desktop-nav" aria-label="Main navigation"></nav>
+      <div class="sidebar-footer"><span class="status-dot"></span> Stored on this device</div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar"><a href="#home" class="mobile-brand"><span class="brand-mark">L.</span> Life Desk</a><span id="top-caption">Personal workspace</span><button class="avatar" id="profile" aria-label="Open settings">U</button></header>
+      <main id="app" tabindex="-1" aria-live="polite"></main>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation"></nav>
+  <dialog id="editor" aria-labelledby="dialog-title"><form id="editor-form"><div class="dialog-head"><h2 id="dialog-title"></h2><button type="button" class="close-button" id="dialog-close" aria-label="Close">×</button></div><div id="fields"></div><p class="form-error" id="form-error" role="alert"></p><div class="dialog-actions"><button type="button" class="button secondary" id="dialog-cancel">Cancel</button><button type="submit" class="button primary" id="dialog-submit">Save</button></div></form></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "Life Desk – Personal Planner",
+  "short_name": "Life Desk",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f4",
+  "theme_color": "#123b37",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
